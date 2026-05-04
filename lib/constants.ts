@@ -1,0 +1,5 @@
+export const LIMITS = {
+  LEADS_PER_SEARCH: 50,
+  GENERATIONS_PER_DAY: 50,
+  SEARCHES_PER_HOUR: 10,
+};
